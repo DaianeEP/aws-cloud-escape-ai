@@ -315,7 +315,7 @@ if st.session_state.sala_atual > len(SALAS_ATIVAS):
 
     st.balloons()
     st.success(f"🎉 **{st.session_state.missao_atual.upper()} CONCLUÍDA!**")
-        st.markdown(f"""
+    st.markdown(f"""
     ### 📊 Relatório Final de Operação
     * **Missão:** {st.session_state.missao_atual}
     * **Tempo Total:** {minutos} minutos e {segundos} segundos
