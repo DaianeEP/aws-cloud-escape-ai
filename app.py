@@ -315,8 +315,39 @@ if st.session_state.sala_atual > len(SALAS_ATIVAS):
 
     st.balloons()
     st.success(f"🎉 **{st.session_state.missao_atual.upper()} CONCLUÍDA!**")
-    st.markdown(f"""
+        st.markdown(f"""
     ### 📊 Relatório Final de Operação
     * **Missão:** {st.session_state.missao_atual}
     * **Tempo Total:** {minutos} minutos e {segundos} segundos
     * **Tentativas Incorretas:** {st.session_state.tentativas_erradas}
+    * **Status:** Pronto para o próximo nível rumo à **CLF-C02**!
+    
+    *Tire um print desta tela e envie no grupo da mentoria!*
+    """)
+    if st.button("🔄 Reiniciar esta Missão"):
+        st.session_state.sala_atual = 1
+        st.session_state.tentativas_erradas = 0
+        st.session_state.inicio_jogo = time.time()
+        st.rerun()
+
+else:
+    sala = SALAS_ATIVAS[st.session_state.sala_atual]
+    
+    st.subheader(sala["titulo"])
+    st.info(sala["cenario"])
+    st.caption(f"💡 {sala['dica_visual']}")
+
+    with st.form(key=f"form_{st.session_state.missao_atual}_{st.session_state.sala_atual}"):
+        resposta_usuario = st.text_input("Digite a senha de desbloqueio:", placeholder="Ex: SENHA").strip().upper()
+        submit = st.form_submit_button("🔓 Destravar Próxima Sala")
+
+        if submit:
+            if resposta_usuario == sala["senha"]:
+                st.success("✅ Acesso concedido! Avançando para o próximo setor...")
+                time.sleep(1)
+                st.session_state.sala_atual += 1
+                st.rerun()
+            else:
+                st.session_state.tentativas_erradas += 1
+                st.error(f"❌ Senha incorreta! Revise os conceitos ou peça uma dica à {NOME_MENTORA} AI na barra lateral.")
+
