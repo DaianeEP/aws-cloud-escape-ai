@@ -6,7 +6,7 @@ import time
 # ==========================================
 # 1. CONFIGURAÇÃO DA PÁGINA E IDENTIDADE
 # ==========================================
-NOME_MENTORA = Daiane Eleutério Pereira 
+NOME_MENTORA = "Daiane Eleutério Pereira" 
 
 st.set_page_config(
     page_title="AWS War Room: Escape Room CLF-C02",
