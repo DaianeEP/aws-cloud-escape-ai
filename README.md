@@ -2,7 +2,7 @@
 
 > **Plataforma gamificada de revisão para a certificação AWS Certified Cloud Practitioner, potencializada por Inteligência Artificial Generativa com Guardrails pedagógicos.**
 
-🔗 **[Acesse a Aplicação ao Vivo]([https://aws-cloud-escape-ai-hkyerreqjp7zzhvdkfzqnl.streamlit.app/])**
+🔗 **[Acesse a Aplicação ao Vivo](https://aws-cloud-escape-ai-hkyerreqjp7zzhvdkfzqnl.streamlit.app/)**
 
 ---
 
@@ -12,7 +12,7 @@ Durante a mentoria preparatória para o exame **AWS Certified Cloud Practitioner
 1. **Tempo limitado de aula síncrona** (encontros semanais de 2 horas), exigindo atividades assíncronas engajadoras.
 2. **Falta de suporte em tempo real** quando os alunos estudam sozinhos e travam em conceitos de arquitetura, segurança ou faturamento.
 
-**A Solução:** Desenvolvi um **Escape Room digital ("War Room")** composto por 4 salas temáticas baseadas nos domínios oficiais da prova, integrado a um **Agente Tutor de IA (Oráculo AWS)** que acompanha o estado atual do aluno e oferece dicas conceituais sem jamais entregar a resposta pronta.
+**A Solução:** Desenvolvi um **Escape Room digital ("War Room")** composto por 3 missões com 4 salas temáticas baseadas nos domínios oficiais da prova, integrado a um **Agente Tutor de IA (Oráculo AWS)** que acompanha o estado atual do aluno e oferece dicas conceituais sem jamais entregar a resposta pronta.
 
 ---
 
@@ -88,5 +88,5 @@ Embora o MVP tenha sido implantado com custo zero para escalabilidade imediata n
 ## 👩‍💻 Autora
 
 Desenvolvido por Daiane Eleutério Pereira, bacharelanda em Inteligência Artificial e mentora de Cloud Computing.
-* [LinkedIn]([https://www.linkedin.com/in/daianeep/])
-* [GitHub]([https://github.com/DaianeEP/])
+* [LinkedIn](https://www.linkedin.com/in/daianeep/)
+* [GitHub](https://github.com/DaianeEP/)
